@@ -97,6 +97,11 @@ I enjoy turning ideas into functional, user-friendly web experiences and explori
   </a>
 </p>
 
+<p align="left">
+  <a href="www.linkedin.com/in/samridhi-asthana-213b1939a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 ---
 
 <p align="center">
