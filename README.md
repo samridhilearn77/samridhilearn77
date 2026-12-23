@@ -61,7 +61,6 @@ I enjoy turning ideas into functional, user-friendly web experiences and explori
 | Project | Description | Tech Stack |
 |---|---|---|
 | **SportsSight AI** | AI-powered sports performance analysis for athletes | Flutter, Dart, Python, FastAPI, OpenCV, MediaPipe, Firebase |
-| **Chat Application** | A web-based chat application with CRUD functionality | Node.js, Express.js, MongoDB, Mongoose, EJS |
 | **Simon Says Game** | Interactive memory-based browser game | HTML, CSS, JavaScript |
 | **Restaurant Website** | Responsive restaurant website | HTML, CSS |
 | **Wanderlust** | Travel and listing web application | HTML, CSS, JavaScript, Node.js, Express.js, MongoDB |
